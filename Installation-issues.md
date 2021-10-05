@@ -30,12 +30,12 @@ sudo apt-get install libfftw3-3 libfftw3-dev libtiff5-dev
 
 **Installing from Github**
 
-Prior to installing `cytomapper`, the following steps need to be taken:
+Prior to installing `cytomapper` with building the vignettes, the following steps need to be taken:
 
 1. Install system libraries
 
 ```
-sudo apt-get install libfontconfig1-dev libcurl4-openssl-dev libssl-dev
+sudo apt-get install libfontconfig1-dev libcurl4-openssl-dev libssl-dev pandoc
 ```
 
 2. Install `remotes`
