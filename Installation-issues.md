@@ -40,6 +40,26 @@ BiocManager::install("cytomapper")
 
 ### Installing the development version
 
+**Installing from Bioconductor**
+
+1. Install `BiocManager`
+
+```
+install.packages("BiocManager")
+```
+
+2. Install the Bioconductor development branch
+
+```
+BiocManager::install(version = "devel")
+```
+
+3. Install `cytomapper`
+
+```
+BiocManager::install("cytomapper")
+```
+
 **Installing from Github**
 
 Prior to installing `cytomapper` with building the vignettes, the following steps need to be taken:
