@@ -18,6 +18,12 @@ sudo apt install r-base
 
 These instructions were taken from [here](https://linuxize.com/post/how-to-install-r-on-ubuntu-20-04/).
 
+Next, install the needed system libraries:
+
+```
+sudo apt-get install libfftw3-3 libfftw3-dev libtiff5-dev
+```
+
 ### Installing the release version
 
 ### Installing the development version
@@ -29,7 +35,7 @@ Prior to installing `cytomapper`, the following steps need to be taken:
 1. Install system libraries
 
 ```
-sudo apt-get install libfftw3-3 libfftw3-dev libtiff5-dev
+sudo apt-get install libfontconfig1-dev
 ```
 
 2. Install `remotes`
@@ -38,4 +44,10 @@ In a new R session, type:
 
 ```
 install.packages("remotes")
+```
+
+3. Install `cytomapper` from Github
+
+```
+remotes::install_github("BodenmillerGroup/cytomapper", build_vignettes = TRUE)
 ```
