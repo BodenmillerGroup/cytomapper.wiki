@@ -35,7 +35,7 @@ Prior to installing `cytomapper`, the following steps need to be taken:
 1. Install system libraries
 
 ```
-sudo apt-get install libfontconfig1-dev
+sudo apt-get install libfontconfig1-dev libcurl4-openssl-dev
 ```
 
 2. Install `remotes`
