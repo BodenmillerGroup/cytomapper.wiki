@@ -21,10 +21,22 @@ These instructions were taken from [here](https://linuxize.com/post/how-to-insta
 Next, install the needed system libraries:
 
 ```
-sudo apt-get install libfftw3-3 libfftw3-dev libtiff5-dev
+sudo apt-get install libfftw3-3 libfftw3-dev libtiff5-dev libfontconfig1-dev libcurl4-openssl-dev
 ```
 
 ### Installing the release version
+
+1. Install `BiocManager`
+
+```
+install.packages("BiocManager")
+```
+
+2. Install `cytomapper`
+
+```
+BiocManager::install("cytomapper")
+```
 
 ### Installing the development version
 
@@ -35,7 +47,7 @@ Prior to installing `cytomapper` with building the vignettes, the following step
 1. Install system libraries
 
 ```
-sudo apt-get install libfontconfig1-dev libcurl4-openssl-dev libssl-dev pandoc pandoc-citeproc
+sudo apt-get install libssl-dev pandoc pandoc-citeproc
 ```
 
 2. Install `remotes`
