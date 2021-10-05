@@ -26,7 +26,15 @@ These instructions were taken from [here](https://linuxize.com/post/how-to-insta
 
 Prior to installing `cytomapper`, the following steps need to be taken:
 
-1. Install `remotes`
+1. Install system libraries
+
+```
+sudo apt-get install libfftw3-3 libfftw3-dev libtiff5-dev
+```
+
+2. Install `remotes`
+
+In a new R session, type:
 
 ```
 install.packages("remotes")
