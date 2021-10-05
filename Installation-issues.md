@@ -35,7 +35,7 @@ Prior to installing `cytomapper` with building the vignettes, the following step
 1. Install system libraries
 
 ```
-sudo apt-get install libfontconfig1-dev libcurl4-openssl-dev libssl-dev pandoc
+sudo apt-get install libfontconfig1-dev libcurl4-openssl-dev libssl-dev pandoc pandoc-citeproc
 ```
 
 2. Install `remotes`
