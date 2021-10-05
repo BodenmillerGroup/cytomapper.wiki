@@ -16,7 +16,7 @@ sudo add-apt-repository 'deb https://cloud.r-project.org/bin/linux/ubuntu focal-
 sudo apt install r-base
 ```
 
-These instructions were taken from [here](https://linuxize.com/post/how-to-install-r-on-ubuntu-20-04/)
+These instructions were taken from [here](https://linuxize.com/post/how-to-install-r-on-ubuntu-20-04/).
 
 ### Installing the release version
 
@@ -26,6 +26,8 @@ These instructions were taken from [here](https://linuxize.com/post/how-to-insta
 
 Prior to installing `cytomapper`, the following steps need to be taken:
 
-```
+1. Install `remotes`
 
+```
+install.packages("remotes")
 ```
