@@ -35,7 +35,7 @@ Prior to installing `cytomapper`, the following steps need to be taken:
 1. Install system libraries
 
 ```
-sudo apt-get install libfontconfig1-dev libcurl4-openssl-dev
+sudo apt-get install libfontconfig1-dev libcurl4-openssl-dev libssl-dev
 ```
 
 2. Install `remotes`
@@ -49,5 +49,5 @@ install.packages("remotes")
 3. Install `cytomapper` from Github
 
 ```
-remotes::install_github("BodenmillerGroup/cytomapper", build_vignettes = TRUE)
+remotes::install_github("BodenmillerGroup/cytomapper", build_vignettes = TRUE, dependencies = TRUE)
 ```
